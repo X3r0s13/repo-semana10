@@ -1,0 +1,9 @@
+Las dos tareas que realizaría primero serían permitir que el ciudadano registre un reporte y permitir que el coordinador asigne ese reporte a un integrante de la veeduría.
+
+Estas tareas son las más importantes porque primero se necesita recibir la información del problema y, una vez registrada, 
+debe existir un responsable que haga el seguimiento. Sin estas funciones, el sistema no cumpliría su objetivo principal.
+
+Para mí, una tarea está terminada cuando:
+- La funcionalidad cumple correctamente con el objetivo para el que fue desarrollada.
+- Se realizaron pruebas y funciona sin errores.
+- El código fue guardado en Git con su respectivo commit y quedó documentado.

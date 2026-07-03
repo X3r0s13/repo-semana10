@@ -1,0 +1,9 @@
+Proyecto: Plataforma comunitaria para reportar daños en las vías públicas.
+
+1. Como ciudadano quiero registrar un reporte de un hueco o daño en una vía con su ubicación y una fotografía para que la veeduría pueda iniciar el seguimiento. (Prioridad Alta)
+
+2. Como coordinador de la veeduría quiero asignar cada reporte a un integrante del equipo para asegurar que todos los casos sean atendidos. (Prioridad Alta)
+
+3. Como integrante de la veeduría quiero actualizar el estado de los reportes para informar el avance de cada caso a la comunidad. (Prioridad Media)
+
+4. Como líder comunitario quiero consultar un historial de reportes resueltos para evaluar las zonas con mayor cantidad de problemas. (Prioridad Baja)

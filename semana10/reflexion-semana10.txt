@@ -1,0 +1,13 @@
+Las metodologías ágiles ayudan a organizar mejor una comunidad porque permiten 
+planificar las tareas por prioridades y distribuir el trabajo de manera clara. El uso de 
+un backlog facilita identificar qué actividades son más importantes y cuáles pueden 
+realizarse después. Además, trabajar por iteraciones permite evaluar los avances, 
+corregir errores y mejorar continuamente el proyecto. La automatización reduce el 
+tiempo dedicado a tareas repetitivas, como el envío de notificaciones o recordatorios. 
+Herramientas como Telegram facilitan la comunicación rápida entre los integrantes 
+del equipo y la comunidad. Esto permite responder con mayor agilidad a los reportes 
+o necesidades que surjan. También mejora el seguimiento de las actividades y la 
+coordinación entre los participantes. Sin embargo, es importante que la 
+automatización se utilice de forma responsable para proteger la información personal 
+y evitar errores. La combinación de organización, comunicación y supervisión humana 
+fortalece los procesos de participación ciudadana y la colaboración comunitaria.

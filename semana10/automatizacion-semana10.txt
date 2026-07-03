@@ -1,0 +1,12 @@
+Evento que activa el flujo:
+Cuando un ciudadano envía un nuevo reporte a través del formulario de la plataforma comunitaria, n8n detecta automáticamente el registro.
+
+Flujo de automatización:
+n8n recibe el nuevo reporte, procesa la información y envía una notificación a un grupo de Telegram donde se encuentran los miembros de la veeduría.
+
+Mensaje que se enviaría a Telegram:
+"Se recibió un nuevo reporte de alumbrado público. Ingresa a la plataforma para revisarlo y asignar un responsable."
+
+Información que no debería enviarse por seguridad:
+No deben enviarse nombres completos, números de documento, direcciones exactas, teléfonos, fotografías personales ni cualquier otro dato sensible. 
+El grupo de Telegram solo debe recibir la notificación y un enlace al sistema para consultar la información de forma segura.
